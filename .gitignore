@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+
+# TypeScript build output
+dist/
+
+# VS Code settings
+.vscode/
+
+# MacOS system files
+.DS_Store
+
+# Logs
+*.log
+
+# Environment files
+.env
